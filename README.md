@@ -112,7 +112,7 @@ dependencies:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mini-catalog-app.git
+git clone https://github.com/MelikeBetulDede/mini-catalog-app.git
 ```
 
 ---
