@@ -57,6 +57,7 @@ lib/
 │   ├── home_screen.dart
 │   ├── product_detail_screen.dart
 │   └── cart_screen.dart
+│   └── checkout_screen.dart
 │
 └── main.dart
 ```
