@@ -176,7 +176,7 @@ void searchProducts(String query) {
                     :filteredProducts[index];
                     return GestureDetector(
                       onTap: () {
-                        Navigator.push(context, MaterialPageRoute(builder: (context) => ProductDetailScreen(product: product, cartIds: cartIds),
+                        Navigator.push(context, MaterialPageRoute(builder: (context) => ProductDetailScreen(product: product, cartIds: cartIds, allProducts: allProducts,),
                           ),
                         );
                       },

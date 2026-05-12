@@ -14,6 +14,9 @@ The application fetches product data from a remote API.
 - Product detail screen
 - Add products to cart
 - Remove products from cart
+- Checkout page
+- Card information validation
+- Payment completion flow
 
 ---
 
@@ -83,6 +86,12 @@ lib/
 * Empty cart state
 * Checkout button
 
+## Checkout Screen
+- Card holder information
+- Card number validation
+- CVV validation
+- Expiry date input
+- Payment completion
 ---
 
 # API Used

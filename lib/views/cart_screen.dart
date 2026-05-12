@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/models/product_model.dart';
-
+import 'package:flutter_application_1/views/checkout_screen.dart';
 class CartScreen extends StatefulWidget {
   final List<Data> products;
   final Set<int> cartIds;
@@ -139,7 +139,16 @@ class _CartScreenState extends State<CartScreen> {
               ),
               SizedBox(height: 12),
               ElevatedButton(
-                onPressed: (){}, 
+                onPressed: (){
+                  Navigator.push(
+                    context, 
+                    MaterialPageRoute(
+                      builder: (context)=>CheckoutScreen(
+                      cartIds: widget.cartIds
+                      ),
+                    ),
+                  );
+                }, 
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.black,
                   minimumSize: Size.fromHeight(50),

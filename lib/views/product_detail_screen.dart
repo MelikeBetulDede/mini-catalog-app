@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/models/product_model.dart';
-
+import 'package:flutter_application_1/views/cart_screen.dart';
 class ProductDetailScreen extends StatefulWidget {
   final Data product;
   final Set<int> cartIds;
-  const ProductDetailScreen({super.key, required this.product, required this.cartIds});
+   final List<Data> allProducts;
+
+  const ProductDetailScreen({super.key, required this.product, required this.cartIds, required this.allProducts});
 
   @override
   State<ProductDetailScreen> createState() => _ProductDetailScreenState();
@@ -16,9 +18,29 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        title: Text("Back"),
-        backgroundColor: Colors.white,
+  title: const Text("Back"),
+  backgroundColor: Colors.white,
+
+  actions: [
+    IconButton(
+      onPressed: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => CartScreen(
+              products: widget.allProducts,
+              cartIds: widget.cartIds,
+            ),
+          ),
+        );
+      },
+      icon: const Icon(
+        Icons.shopping_bag_outlined,
+        color: Colors.black,
       ),
+    ),
+  ],
+),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
